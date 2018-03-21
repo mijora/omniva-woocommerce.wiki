@@ -1,5 +1,5 @@
 # SVARBU!
-Parsiųstą .zip failą reikia išardyti (unzip) ir diegti be pirminio aplanko!!!
+**Parsiųstą .zip failą reikia išardyti (unzip) ir diegti be pirminio aplanko!!!**
 
 # Omniva Modulio woocommerce sistemai diegimo instrukcija.
 Modulis skirtas woocommerce modulio praplėtimui, pridėti omniva kurjerio ir paštomatų siuntimo galimybes elektroninėje parduotuvėje.
