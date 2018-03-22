@@ -1,7 +1,7 @@
 # Omniva modulio, skirto woocommerce sistemai, naudojimosi instrukcija
 ### Pirmas žingsnis - sukonfigūruoti modulį
 * Atsidaryti Woocommerce modulio **nustatymus**, pasirinkti **pristatymą**
-* Prie galimų nustatymų būdų turi būti **"Omniva shipping"**, kurį ir pasirinkite
+* Prie galimų nustatymų būdų turi būti **"Omniva shipping/Siuntimas su Omniva"**, kurį ir pasirinkite
 * Atsidarusiame lange, užpildykite visą reikiamą informaciją, įsitikinkite, uždėta varnelė prie įjungimo, ir išsaugokite.
 ### Užsakymas
 * Užsakymas iš kliento pusės lieka nepakitęs, tik prisdeda papildomi Omnivos siuntimo būdai. Jeigu pasirinktas Omniva terminalų sąrašas, užsakymo metu klientas turi pasirinkti norimą terminalą prie pristatymo lauko.
