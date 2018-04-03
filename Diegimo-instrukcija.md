@@ -15,7 +15,9 @@ Modulis skirtas woocommerce modulio praplėtimui, pridėti omniva kurjerio ir pa
 
 Diegimas baigtas!
 
+***
+
 [Išbandykite](http://prestashop16.omniva.mijora.lt/admin786c7j0bz/index.php?controller=AdminLogin&token=ec6bf7b9b46c0b383394eaf87a0feb44)
 
-omniva@mijora.lt
-omniva2018
+> omniva@mijora.lt
+> omniva2018
