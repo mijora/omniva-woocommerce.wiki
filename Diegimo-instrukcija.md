@@ -17,7 +17,7 @@ Diegimas baigtas!
 
 ***
 
-[Išbandykite](http://prestashop16.omniva.mijora.lt/admin786c7j0bz/index.php?controller=AdminLogin&token=ec6bf7b9b46c0b383394eaf87a0feb44)
+[Išbandykite](http://woocommerce.omniva.mijora.lt/wp-login.php)
 
-> omniva@mijora.lt<br>
+> omniva<br>
 > omniva2018
