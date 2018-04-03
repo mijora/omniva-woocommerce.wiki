@@ -1,4 +1,7 @@
 # Omniva modulio, skirto woocommerce sistemai, naudojimosi instrukcija
+
+[Naudojimosi video](https://mijora.ams3.digitaloceanspaces.com/Woocommerce%202018%20geras.webm)
+
 ### Pirmas žingsnis - sukonfigūruoti modulį
 * Atsidaryti Woocommerce modulio **nustatymus**, pasirinkti **pristatymą**
 * Prie galimų nustatymų būdų turi būti **"Omniva shipping/Siuntimas su Omniva"**, kurį ir pasirinkite
