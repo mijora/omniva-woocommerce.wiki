@@ -1,5 +1,10 @@
 Welcome to the omniva-woocommerce wiki!
 
+[http://woocommerce.omniva.mijora.lt/wp-login.php](http://woocommerce.omniva.mijora.lt/wp-login.php)
+
+> vartotojo vardas: omniva<br>
+> slapatažodis: omniva2018
+
 # Atnaujinimai
 
 * **Versija 1.3.1** _2018-03-13_
