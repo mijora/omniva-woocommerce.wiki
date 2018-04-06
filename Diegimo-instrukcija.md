@@ -17,7 +17,3 @@ Diegimas baigtas!
 
 ***
 
-[http://woocommerce.omniva.mijora.lt/wp-login.php](http://woocommerce.omniva.mijora.lt/wp-login.php)
-
-> vartotojo vardas: omniva<br>
-> slapatažodis: omniva2018
