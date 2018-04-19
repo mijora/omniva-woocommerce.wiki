@@ -1,5 +1,12 @@
 Welcome to the omniva-woocommerce wiki!
 
+[Parsisiųsti diegimo instrukciją (PDF)](https://mijora.ams3.digitaloceanspaces.com/omniva%20woocommerce%203_3.pdf)
+
+[Parsisiųsti naudojimosi instrukciją (PDF)]()
+
+[Naudojimosi video](https://mijora.ams3.digitaloceanspaces.com/Woocommerce%202018%20geras.webm)
+
+_Demo_<br>
 [http://woocommerce.omniva.mijora.lt/wp-login.php](http://woocommerce.omniva.mijora.lt/wp-login.php)
 
 > vartotojo vardas: omniva<br>
