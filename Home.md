@@ -1,6 +1,6 @@
 Welcome to the omniva-woocommerce wiki!
 
-[Parsisiųsti diegimo instrukciją (PDF)](https://mijora.ams3.digitaloceanspaces.com/omniva%20woocommerce%203_3.pdf)
+[Parsisiųsti diegimo instrukciją (PDF)](https://mijora.ams3.digitaloceanspaces.com/omniva%20woocommerce%203_3n.pdf)
 
 [Parsisiųsti naudojimosi instrukciją (PDF)]()
 
