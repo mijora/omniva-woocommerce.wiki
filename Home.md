@@ -2,7 +2,7 @@ Welcome to the omniva-woocommerce wiki!
 
 [Parsisiųsti diegimo instrukciją (PDF)](https://mijora.ams3.digitaloceanspaces.com/omniva%20woocommerce%203_3n.pdf)
 
-[Parsisiųsti naudojimosi instrukciją (PDF)]()
+[Parsisiųsti naudojimosi instrukciją (PDF)](https://mijora.ams3.digitaloceanspaces.com/Woocommerce%20instrukcija.pdf)
 
 [Naudojimosi video](https://mijora.ams3.digitaloceanspaces.com/Woocommerce%202018%20geras.webm)
 
